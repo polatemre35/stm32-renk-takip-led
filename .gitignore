@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+veri/
+data/
+firmware/*/Debug/
+firmware/*/Release/
+firmware/*/.settings/
+firmware/*/build/

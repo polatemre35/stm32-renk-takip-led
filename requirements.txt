@@ -1,0 +1,15 @@
+# Proje 2 - Renk Takip ile LED Parlaklik Kontrolu (Python 3.12+ onerilir)
+opencv-python==5.1.0.95
+numpy==2.5.5
+pyserial==3.5
+tinydb==4.9.0
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6
